@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-mongoose.connect('mongodb+srv://kshitijarenuke:Kshitija123@cluster0.narpy89.mongodb.net/?appName=Cluster0');
+mongoose.connect('mongodb://localhost:27017/itm');
 
 const db=mongoose.connection;
 
